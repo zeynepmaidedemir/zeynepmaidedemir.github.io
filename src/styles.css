@@ -279,14 +279,14 @@ main, .nav, .footer { position: relative; z-index: 1; }
 }
 .card-links a:hover { text-decoration: underline; }
 
-.apple-line {
+.store-line {
   text-align: center;
   color: var(--muted);
   margin-top: 32px;
   font-size: 15px;
 }
-.apple-line a { color: var(--brand); font-weight: 600; }
-.apple-line a:hover { text-decoration: underline; }
+.store-line a { color: var(--brand); font-weight: 600; }
+.store-line a:hover { text-decoration: underline; }
 
 .sub-gap { margin-top: 56px; }
 

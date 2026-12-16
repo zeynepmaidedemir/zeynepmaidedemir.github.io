@@ -10,12 +10,13 @@ export const profile = {
   github: 'https://github.com/zeynepmaidedemir',
   linkedin: 'https://www.linkedin.com/in/zeynep-maide-demir/',
   instagram: 'https://www.instagram.com/zeynepdofficial/',
+  appStore: 'https://apps.apple.com/developer/id6773436207',
   googlePlay: 'https://play.google.com/store/apps/developer?id=Zeynep+Maide+Demir',
   cv: './Zeynep_Maide_Demir_CV.pdf',
 }
 
 export const stats = [
-  { value: '3', label: 'Apps & games live on Google Play' },
+  { value: '3', label: 'Apps & games live on the App Store & Google Play' },
   { value: '9', label: 'Shipped products: mobile, games & web' },
   { value: '4', label: 'Erasmus+ mobilities in Poland' },
   { value: '4', label: 'Languages (TR · EN · PL · ES)' },
@@ -24,11 +25,12 @@ export const stats = [
 export const projects = [
   {
     name: 'MeetEra: Erasmus Buddy',
-    tag: 'Android · Google Play',
+    tag: 'iOS · Android · Published',
     description:
       'A community app for Erasmus & international students: buddy matching, city-based event discovery, a second-hand marketplace, group chats and full push + in-app notifications. Started as my graduation project; selected for the Tech Istanbul Pre-Incubation Program 2026. "Your world. Your era."',
     tech: ['Flutter', 'Dart', 'Firebase', 'Cloud Functions', 'FCM', 'UI/UX'],
     links: [
+      { label: 'App Store', url: 'https://apps.apple.com/app/id6773436205' },
       {
         label: 'Google Play',
         url: 'https://play.google.com/store/apps/details?id=com.meetera.app',
@@ -48,11 +50,12 @@ export const projects = [
   },
   {
     name: 'HabQuest',
-    tag: 'Android · Google Play',
+    tag: 'iOS · Android · Published',
     description:
       'A gamified habit-tracking app where building routines feels like an RPG: quests, XP, level-ups, badges, leaderboards, a built-in Pomodoro timer, detailed stats and themes. Shipped end-to-end with a premium tier, AdMob ads and in-app purchases.',
-    tech: ['Flutter', 'Dart', 'Firebase', 'AdMob', 'Play Billing'],
+    tech: ['Flutter', 'Dart', 'Firebase', 'AdMob', 'StoreKit', 'Play Billing'],
     links: [
+      { label: 'App Store', url: 'https://apps.apple.com/app/id6777351264' },
       {
         label: 'Google Play',
         url: 'https://play.google.com/store/apps/details?id=com.zeynepdemir.habquest',
@@ -62,11 +65,12 @@ export const projects = [
   },
   {
     name: 'Gümrük Muhafaza',
-    tag: 'Android · Google Play',
+    tag: 'iOS · Android · Published',
     description:
       'A "Papers, Please"-style customs-inspection simulation: inspect luggage, question passengers and decide who passes. Features a transparent rule engine, a 7-day story campaign with four endings, a reputation economy and fully procedural pixel-art generated from code.',
     tech: ['Flutter', 'Flame', 'AdMob', 'Procedural Art'],
     links: [
+      { label: 'App Store', url: 'https://apps.apple.com/app/id6781061063' },
       {
         label: 'Google Play',
         url: 'https://play.google.com/store/apps/details?id=com.zeynep.borderPatrolGame',
@@ -132,7 +136,7 @@ export const projects = [
 export const skills = [
   {
     group: 'Mobile Development',
-    items: ['Flutter', 'Dart', 'Firebase', 'Cloud Functions', 'Push Notifications', 'In-App Purchase', 'Google Play release'],
+    items: ['Flutter', 'Dart', 'Firebase', 'Cloud Functions', 'Push Notifications', 'In-App Purchase', 'App Store / Play release'],
   },
   {
     group: 'Game Development',
